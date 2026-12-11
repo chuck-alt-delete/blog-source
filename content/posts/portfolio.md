@@ -17,11 +17,36 @@ I was featured on Stanislav Kozlovski's Kafka Community Spotlight:
 
 ## Conduktor Assets
 
-As a Senior Solutions Architect at Conduktor, I partner with some of our largest enterprise customers to scale, secure, share, and govern their real-time data using Conduktor technologies. Here are a couple of public assets I can highlight:
+As a Senior Solutions Architect at Conduktor, I partner with some of our largest enterprise customers to scale, secure, share, and govern their real-time data using Conduktor technologies. Here are some public assets I can highlight.
 
-- I wrote an opinionated [https://github.com/conduktor/self-service-template](template repo) to make it easier for customers to adopt Conduktor's Kafka gitops framework known as Conduktor Federated Ownership.
-- I created a [https://github.com/conduktor/conduktor-gateway-kubernetes-tutorial](Kubernetes tutorial) to help customers deploy Conduktor's Kafka proxy into their kubernetes environments with proper SNI routing.
-- I developed [hands-on Conduktor workshops](https://www.conduktor.io/events/webinars/simplifying-kafka-on-aws-msk) in collaboration with AWS MSK to train customers and prospects on how to effectively use Conduktor's Kafka proxy.
+### Talks and Workshops
+
+See [Conduktor Talks and Workshops](/posts/conduktor-talks) for the embedded videos.
+
+- Confluent Current 2026 (San Francisco): [The Partition Tax: A Playbook for Right-Sizing Your Kafka Clusters](https://current.confluent.io/san-francisco/sessions#session-SESS-114) -- [slides](https://chuck-alt-delete.github.io/partition-tax)
+- [Tales From Field Engineering, Ep. 1: Achieving FedRAMP High Without Re-platforming Kafka](https://youtu.be/JUsQAD97tt8)
+- [Kafka Self-Service Done Right: Delegate Ownership Without Losing Control](https://youtu.be/2LMsUolPguc)
+- I developed hands-on workshops in collaboration with AWS MSK to train customers and prospects on how to effectively use Conduktor's Kafka proxy.
+  - [Kafka Field-Level Encryption End to End: Encrypt, Rotate Keys, and Control Who Decrypts](https://youtu.be/qWLNev-9vZQ)
+  - [Workshop: Advanced Kafka Virtualization: Virtual Clusters, Topic Views, and External Data Sharing](https://youtu.be/MCu5fMHcGN4)
+  - [Introduction to Kafka Proxy Capabilities (authentication, networking, virtualization)](https://youtu.be/D0OMx-guT-0)
+
+### Open Source Repositories for Customers
+
+- [self-service-template](https://github.com/conduktor/self-service-template) -- I wrote this opinionated template repo to make it easier for customers to adopt Conduktor Self-Service, Conduktor's GitOps framework for federated Kafka ownership. It covers both the Conduktor CLI and Terraform, including ApplicationGroups with application API keys.
+- [self-service-getting-started](https://github.com/conduktor/self-service-getting-started) -- I'm the top contributor to this end-to-end example of a Self-Service setup. I rebuilt it around ResourcePolicy and extended it with a second application, cross-team data sharing, and an Avro producer with schema subject grants.
+- [conduktor-gateway-kubernetes-tutorial](https://github.com/conduktor/conduktor-gateway-kubernetes-tutorial) -- A hands-on tutorial I co-created to help customers deploy Conduktor's Kafka proxy into their Kubernetes environments with proper SNI routing.
+- [skills](https://github.com/conduktor/skills) -- Agent Skills that give AI coding assistants Conduktor platform expertise. I'm the second-largest contributor and built out the Self-Service skill, including bootstrapping Self-Service with the CLI.
+- [conduktor-reference-architecture](https://github.com/conduktor/conduktor-reference-architecture) -- Reference deployments of the Conduktor platform. I contributed a Kafka 4 client OIDC example and fixes to the Gateway reference configuration.
+
+### Documentation
+
+I've contributed 20+ merged changes to the [Conduktor documentation](https://docs.conduktor.io), including:
+
+- Rewriting the Self-Service quick start around ResourcePolicy, cross-team sharing, and application API keys
+- Adding Gateway on Amazon ECS to the AWS deployment guide
+- Documenting the Data Quality interceptor
+- Improving the SNI routing guide and linking it to the hands-on Kubernetes tutorial
 
 ## Materialize Assets
 
