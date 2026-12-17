@@ -9,7 +9,9 @@ Here are some talks and workshops I've given as a Senior Solutions Architect at 
 
 ## Confluent Current 2026: The Partition Tax: A Playbook for Right-Sizing Your Kafka Clusters
 
-At [Current 2026 in San Francisco](https://current.confluent.io/san-francisco/sessions#session-SESS-114), I presented a playbook for cutting the cost of over-partitioned Kafka clusters. Kafka makes over-provisioning partitions the path of least resistance, and once a topic is keyed, you can't take partitions back. The talk covers four layers, organized by who can act and when:
+{{< vimeo 1254444483 >}}
+
+At [Current 2026 in San Francisco](https://current.confluent.io/san-francisco-2026-sessions/the-partition-tax-a-playbook-for-right-sizing-your-kafka-clusters-sf26), I presented a playbook for cutting the cost of over-partitioned Kafka clusters. Kafka makes over-provisioning partitions the path of least resistance, and once a topic is keyed, you can't take partitions back. The talk covers four layers, organized by who can act and when:
 
 | Layer | Who acts | When |
 |-------|----------|------|
@@ -18,7 +20,7 @@ At [Current 2026 in San Francisco](https://current.confluent.io/san-francisco/se
 | **Optimize** | app teams | at design time |
 | **Patch** | platform team | without app changes |
 
-[View the slides](https://chuck-alt-delete.github.io/partition-tax) ([source](https://github.com/chuck-alt-delete/partition-tax)).
+[Watch the recording on the Current site](https://current.confluent.io/san-francisco-2026-sessions/the-partition-tax-a-playbook-for-right-sizing-your-kafka-clusters-sf26), or [view the slides](https://chuck-alt-delete.github.io/partition-tax) ([source](https://github.com/chuck-alt-delete/partition-tax)).
 
 ## Tales From Field Engineering, Ep. 1: Achieving FedRAMP High Without Re-platforming Kafka
 
