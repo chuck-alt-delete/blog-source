@@ -23,7 +23,7 @@ As a Senior Solutions Architect at Conduktor, I partner with some of our largest
 
 See [Conduktor Talks and Workshops](/posts/conduktor-talks) for the embedded videos.
 
-- Confluent Current 2026 (San Francisco): [The Partition Tax: A Playbook for Right-Sizing Your Kafka Clusters](https://vimeo.com/1254444483) -- [session page](https://current.confluent.io/san-francisco-2026-sessions/the-partition-tax-a-playbook-for-right-sizing-your-kafka-clusters-sf26) -- [slides](https://chuck-alt-delete.github.io/partition-tax)
+- Confluent Current 2026 (San Francisco): [The Partition Tax: A Playbook for Right-Sizing Your Kafka Clusters](https://current.confluent.io/san-francisco-2026-sessions/the-partition-tax-a-playbook-for-right-sizing-your-kafka-clusters-sf26) -- [recording](/posts/conduktor-talks) -- [slides](https://chuck-alt-delete.github.io/partition-tax)
 - [Tales From Field Engineering, Ep. 1: Achieving FedRAMP High Without Re-platforming Kafka](https://youtu.be/JUsQAD97tt8)
 - [Kafka Self-Service Done Right: Delegate Ownership Without Losing Control](https://youtu.be/2LMsUolPguc)
 - I developed hands-on workshops in collaboration with AWS MSK to train customers and prospects on how to effectively use Conduktor's Kafka proxy.
